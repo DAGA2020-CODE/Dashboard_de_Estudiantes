@@ -1,0 +1,19 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f3f3; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+app-dashboard {
+  display: block;
+  width: 90%;
+  max-width: 550px;
+  background: #b8e6f2;     
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  text-align: center;
+}
